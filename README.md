@@ -46,3 +46,7 @@ Then run the following commands:
 > Spin up localstack: `docker-compose up`  
 > `cd .\terratest\`  
 > Run the Terratest: `go test`
+
+## License
+
+[MIT](LICENSE)
